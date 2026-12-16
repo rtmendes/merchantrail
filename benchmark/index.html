@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Benchmark method | MerchantRail</title>
+<meta name="description" content="Five pass/fail tests for comparing how ready stores are for AI shopping agents.">
+<meta property="og:title" content="Benchmark method">
+<meta property="og:description" content="Five pass/fail tests for comparing how ready stores are for AI shopping agents.">
+<meta property="og:type" content="website">
+<link rel="canonical" href="https://rtmendes.github.io/merchantrail/benchmark/">
+<meta property="og:url" content="https://rtmendes.github.io/merchantrail/benchmark/">
+
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../styles.css">
+<script>document.documentElement.className='js'</script>
+
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top"><div class="wrap">
+<a class="logo" href="../index.html">MerchantRail</a>
+<button type="button" class="btn alt menu-btn" aria-expanded="false">Menu</button>
+<nav class="main" aria-label="Main"><a href="../articles/index.html">Research</a><a href="../lab/index.html">Lab</a><a href="../readiness/index.html">Readiness check</a><a href="../benchmark/index.html" aria-current="page">Benchmark</a><a href="../shows/index.html">Shows</a><a href="../playbook/index.html">Playbook</a><a href="../sponsors/index.html">Sponsors</a></nav>
+</div></header>
+<main id="main">
+<div class="wrap"><h1>Benchmark method</h1>
+<p class="lede">Five tests, 20 points each. Run them by hand on your store and any store you want to compare. We publish no scores for real brands.</p>
+<div class="scroll"><table><thead><tr><th>Test</th><th>How to run it</th><th>Passes when</th></tr></thead><tbody>
+<tr><td>Agent access</td><td>Request a product page with scripts turned off; review bot rules.</td><td>The product content loads and your policy for agents is deliberate.</td></tr>
+<tr><td>Catalog data</td><td>Inspect the page for structured product data.</td><td>Price, currency and availability are present and match the page.</td></tr>
+<tr><td>Return terms</td><td>Look for the terms as text linked from the product.</td><td>Final-sale and return rules are readable as text.</td></tr>
+<tr><td>Subscription clarity</td><td>Add a recurring item and read the step before payment.</td><td>Renewal price and timing are stated before approval.</td></tr>
+<tr><td>Agent checkout</td><td>Ask your platform which agent checkout routes are enabled.</td><td>There is a supported, documented route.</td></tr></tbody></table></div>
+<h2>Illustrative example (fictional stores)</h2><div class="scroll"><table><thead><tr><th>Store</th><th>Access</th><th>Catalog</th><th>Terms</th><th>Subscriptions</th><th>Checkout</th><th>Score</th></tr></thead><tbody>
+<tr><td>Juniper &amp; Pine Candle Co.</td><td>Pass</td><td>Pass</td><td>Fail</td><td>Pass</td><td>Fail</td><td>60</td></tr><tr><td>Harbor Oat Coffee</td><td>Fail</td><td>Pass</td><td>Pass</td><td>Fail</td><td>Fail</td><td>40</td></tr></tbody></table></div>
+<div data-bench><h2>Your sheet</h2><form class="card"><label>Store name<input type="text" name="store" required maxlength="80"></label>
+<label><input type="checkbox" name="access"> Agent access passes</label><label><input type="checkbox" name="catalog"> Catalog data passes</label><label><input type="checkbox" name="terms"> Return terms pass</label><label><input type="checkbox" name="subs"> Subscription clarity passes</label><label><input type="checkbox" name="checkout"> Agent checkout passes</label>
+<p><button class="btn" type="submit">Add to sheet</button></p></form>
+<div class="scroll"><table><thead><tr><th>Store</th><th>Access</th><th>Catalog</th><th>Terms</th><th>Subscriptions</th><th>Checkout</th><th>Score</th><th></th></tr></thead><tbody></tbody></table></div>
+<p><button type="button" class="btn alt" data-csv>Download CSV</button></p></div></div>
+</main>
+<footer><div class="wrap">
+<p><a href="../start/index.html">Where to start</a><a href="../guests/index.html">Be a guest</a><a href="../about/index.html">About</a><a href="../sources/index.html">Sources</a><a href="../disclosure/index.html">Editorial and disclosure</a><a href="../privacy/index.html">Privacy</a></p>
+<p>MerchantRail is independent. It is not affiliated with, endorsed by or sponsored by American Express, Visa, Mastercard, Stripe, Google, OpenAI or any other company named here. Trademarks belong to their owners. Educational information, not legal or financial advice.</p>
+</div></footer>
+<script>window.SITE={"formEndpoint":"","contactEmail":""}</script>
+<script src="../app.js"></script>
+</body>
+</html>
